@@ -42,7 +42,7 @@ body{
     padding: 10px;
     border-radius: 5px;
     border: 1px solid black;
-    /* border-style: double; */
+
 
 }
 .form-group textarea{
@@ -63,7 +63,7 @@ body{
     text-decoration: underline;
 }
 .form-group input{ 
-     /* flex: 1 */
+    
     padding: 10px;}
 
 .form-group label{
@@ -72,18 +72,7 @@ body{
 .form-group input[type="radio"]{
     margin: 0px;}
 
-/* #gender {
-    display: block;
-    align-items: end;
-    padding: 0px;
-     */
-
-
-/* } */
 .sex{
     float: right;
     }
-    .sex input{
-        padding-left: 30px;
-    }
-
+    
